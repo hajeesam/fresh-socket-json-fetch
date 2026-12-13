@@ -1,0 +1,21 @@
+{
+  "name": "fresh-socket-json-fetch",
+  "version": "1.0.0",
+  "description": "Reliable JSON fetching for Node services that intermittently die on stale keep-alive sockets.",
+  "type": "module",
+  "main": "./src/resilient-fetch.mjs",
+  "exports": {
+    ".": "./src/resilient-fetch.mjs"
+  },
+  "bin": {
+    "fresh-json": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.mjs https://example.com --attempts 1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

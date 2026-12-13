@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#12332b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <text x="70" y="105" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Fresh-Socket JSON Fetch</text>
+  <text x="72" y="155" font-family="Arial, sans-serif" font-size="25" fill="#b8f7d4">Stop losing daily jobs to stale keep-alive sockets.</text>
+  <g font-family="Consolas, monospace" font-size="21">
+    <rect x="70" y="205" width="470" height="86" rx="14" fill="#111827" stroke="#334155"/>
+    <text x="95" y="240" fill="#fca5a5">fetch failed</text>
+    <text x="95" y="270" fill="#94a3b8">UND_ERR_SOCKET · other side closed</text>
+    <path d="M565 248 H650" stroke="#34d399" stroke-width="5"/>
+    <path d="M635 232 L655 248 L635 264" fill="none" stroke="#34d399" stroke-width="5"/>
+    <rect x="675" y="205" width="455" height="86" rx="14" fill="#052e22" stroke="#34d399"/>
+    <text x="700" y="240" fill="#a7f3d0">fresh socket · bounded retry</text>
+    <text x="700" y="270" fill="#d1fae5">200 OK · valid JSON · attempt history</text>
+  </g>
+</svg>
